@@ -125,7 +125,7 @@ def s4(c, t, S):
             c.drawCircle(190, y + 115, 64, _paint(WHITE))
             icon(c, t, at + 0.1, ic, 190, y + 115, 64, RED)
             reveal_plain(c, t, at + 0.15, s, 290, y + 100, 38, DARK)
-            reveal_plain(c, t, at + 0.3, sub, 290, y + 160, 30, DARK, 'Light')
+            reveal_plain(c, t, at + 0.3, sub, 290, y + 160, 30, DARK)
     jr = S.cue('votre juridique')
     if t >= jr:
         chip(c, t, jr, 'Le juridique tranche', 540, 1340, RED, WHITE, 30, align='center')
