@@ -94,7 +94,7 @@ def s3(c, t, S):
                 rrect(c, 140, y, 800, 64, 18, WHITE)
                 reveal_plain(c, t, at, src, 170, y + 43, 28, DARK)
                 reveal_plain(c, t, at + 0.15, dst, 910, y + 43, 28, RED, 'Medium', 'right')
-    cx = S.cue('dans le contexte')
+    cx = S.cue('Fournissez')
     card(c, t, cx, 90, 1130, 900, 300, DARK, 32, 'up')
     if prog(t, cx, 0.5) > 0.4:
         small(c, 'Le contexte du modèle', 140, 1190, 20, WHITE)
