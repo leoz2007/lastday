@@ -139,7 +139,7 @@ def s3(c, t, S):
     if prog(t, cp, 0.5) > 0.4:
         chip(c, t, cp + 0.1, 'C2PA', 130, 1150, RED, WHITE, 34)
         small(c, 'Standard ouvert · exemple à date', 300, 1192, 20, DARK)
-    fa = S.cue('falsifié')
+    fa = S.cue('La signature révèle')
     card(c, t, fa, 90, 1280, 900, 150, DARK, 32, 'up')
     if prog(t, fa, 0.5) > 0.4:
         icon(c, t, fa + 0.1, 'lock', 170, 1355, 54, WHITE)

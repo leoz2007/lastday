@@ -1,6 +1,6 @@
 # Capsule 81 · Désapprentissage
 
-Texte de la voix off (285 mots).
+Texte de la voix off (295 mots).
 
 ## Scène 1 · Accroche
 
@@ -20,7 +20,7 @@ Cela touche le droit à l'effacement du RGPD, le règlement européen sur les do
 
 ## Scène 5 · Ce que ça change côté produit
 
-Côté produit, misez sur la prévention. Évitez les données personnelles dans l'entraînement ou le fine-tuning, l'ajustement d'un modèle sur vos données. Préférez le RAG, qui va chercher vos documents au moment de la question. Là, supprimer un document de la base est simple, et facile à contrôler.
+Côté produit, misez sur la prévention. Évitez les données personnelles dans l'entraînement ou le fine-tuning, l'ajustement d'un modèle sur vos données. Préférez le RAG, qui va chercher vos documents au moment de la question. Là, supprimer un document de la base est simple, et facile à contrôler, à condition de purger aussi les copies et les caches.
 
 ## Scène 6 · Questions à poser au cadrage
 
