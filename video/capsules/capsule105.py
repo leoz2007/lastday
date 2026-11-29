@@ -184,18 +184,18 @@ SCENES = [
     dict(kind='content', draw=s2, name='Prototyper et générer des variantes', text=(
         "D'abord, prototyper. Décrivez un écran ou un parcours : l'IA génère une maquette cliquable, "
         "voire une petite application. "
-        "Générez aussi des variantes, par exemple trois façons de présenter un formulaire, pour les comparer. "
+        "Générez aussi des variantes : trois façons de présenter un formulaire, à comparer. "
         "L'objectif n'est pas la qualité du code, mais apprendre vite.")),
     dict(kind='content', draw=s3, name='Tester tôt et synthétiser les entretiens', text=(
-        "Ensuite, testez tôt, avec de vrais utilisateurs, pas avec l'IA qui joue l'utilisateur. "
+        "Testez tôt, avec de vrais utilisateurs, pas avec l'IA qui joue l'utilisateur. "
         "Après les entretiens, l'IA aide à synthétiser : thèmes récurrents, citations, irritants. "
         "Mais relisez la synthèse face aux transcriptions : elle peut lisser une nuance, "
         "ou inventer une tendance.")),
     dict(kind='content', draw=s4, name='Trois risques', text=(
         "Trois risques. Confondre prototype et produit : la démo marche, mais sécurité, données et maintenance "
         "restent à construire. Le biais de synthèse : l'IA retient le fréquent, et peut écarter le signal faible. "
-        "Enfin, les données d'entretien sont souvent personnelles : informez, anonymisez, "
-        "et respectez le RGPD, le règlement européen sur les données personnelles, avec votre juridique.")),
+        "Enfin, les données d'entretien sont souvent personnelles : informez, anonymisez. "
+        "Pour le RGPD, le règlement européen sur les données personnelles, votre juridique tranche.")),
     dict(kind='content', draw=s5, name='Ce que ça change côté produit', text=(
         "Côté produit, l'IA accélère la discovery, elle ne décide pas. "
         "La PO, la product owner, reste responsable de la décision : quoi construire, pour qui, et pourquoi. "
@@ -208,7 +208,7 @@ SCENES = [
         "À retenir : l'IA vous fait apprendre plus vite, mais la décision reste la vôtre. "
         "Prototypez, testez avec de vrais utilisateurs, relisez. "
         "C'était la dernière capsule de la saison huit, et de tout ce parcours. "
-        "Merci de l'avoir suivi jusqu'ici, avec autant de curiosité et d'exigence. "
+        "Merci de l'avoir suivi avec autant de curiosité. "
         "Vous avez maintenant de quoi cadrer, questionner et décider. À vous de construire !")),
 ]
 
