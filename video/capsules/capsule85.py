@@ -48,7 +48,7 @@ def s2(c, t, S):
     lv = S.cue('un étudiant')
     card(c, t, lv, 90, 1040, 900, 390, LIGHT, 36, 'up')
     if prog(t, lv, 0.5) > 0.4:
-        small(c, 'Un étudiant', 140, 1100, 20, DARK)
+        small(c, 'Livres lus · illustratif', 140, 1100, 20, DARK)
         ml = S.cue('mille livres')
         for k in range(10):
             col = RED if k < 9 else DARK
@@ -63,7 +63,6 @@ def s2(c, t, S):
             p = ease(prog(t, dx, 0.3))
             rrect(c, 640, 1300 - 150 * p, 26, 150 * p, 6, PL)
             small(c, 'Langue B', 640, 1350, 20, DARK)
-            small(c, 'Illustratif', 940, 1350, 18, DARK, align='right')
 
 
 def s3(c, t, S):
