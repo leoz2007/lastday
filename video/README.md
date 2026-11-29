@@ -33,6 +33,7 @@ python3 video/preview.py 04 0.55      # aperçu au milieu de chaque scène
 - **La voix n'est jamais régénérée** si `video/audio/capsuleNN.mp3` et `.json` existent déjà. Le rendu ne coûte donc aucun crédit. Pour une nouvelle voix (par exemple après une modification du texte), supprimez ces deux fichiers et lancez le rendu avec `ELEVENLABS_API_KEY` dans l'environnement. Si le texte ne correspond plus à l'audio en cache, le moteur le signale et garde l'audio existant.
 - Voix : « Julien - Friendly French Tech Explainer » (`VuE88ydpXAhBTNxFI7WF`), modèle `eleven_v4`, endpoint `text-to-speech/{voice}/with-timestamps`, sortie mp3 44,1 kHz 192 kbit/s.
 - Calage : chaque scène démarre 0,15 s avant son premier mot, et chaque animation se déclenche sur le mot prononcé (`S.cue("mot")`). Les sous-titres viennent de l'alignement mot à mot. Il n'y a aucune déformation temporelle.
+- Pied de page : logo Devoteam AI Apps (`video/assets/`), en trois variantes selon le fond (couleur sur blanc, cercle rouge et texte blanc sur gris foncé, tout blanc sur rouge). Taille et position : `LOGO_H` et `LOGO_CY` dans `engine.py`.
 - Encodage : une vidéo par scène (frames skia en BGRA envoyées à ffmpeg avec `-pix_fmt bgra`), concaténation en `-c copy`, puis ajout de l'audio en `-c:v copy` (AAC 192k, `+faststart`). La vidéo dure la voix plus 1,5 s (0,5 s avant, 1 s après).
 
 ## Ce qui n'a pas pu être vérifié
