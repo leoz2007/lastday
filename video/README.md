@@ -8,6 +8,7 @@ Capsules vidéo verticales (1080×1920, 30 fps) pour donner un vernis technique 
 - saison 4 : capsules 39 à 54, industrialisation (text-to-SQL, agents vocaux, context engineering, embeddings, extraction en masse, agents sur ordinateur, petits modèles, POC vers production, LLMOps, A/B testing, guardrails, red teaming, propriété intellectuelle, contrats, gouvernance, planification). `SERIES = (39, 54)`, brief dans `video/BRIEF_S4.md`.
 - saison spéciale : capsules 55 à 65, déployer des agents de code IA « on premise » (souveraineté, modèles et inférence, harness, LLM hub, contexte et outils, sécurité, FinOps, observabilité, qualité, gouvernance, adoption). `SERIES = (55, 65)`, brief dans `video/BRIEF_SPE.md`. Par exception, les noms d'outils y sont cités, comme exemples à date.
 - saison 5 : capsules 66 à 75, sujets avancés (Mixture of Experts, lois d'échelle, interprétabilité, calibration, bases vectorielles, évaluer un agent, reward hacking, spec-driven development, interopérabilité des agents, calcul confidentiel). `SERIES = (66, 75)`, brief dans `video/BRIEF_S5.md`.
+- saisons 6, 7 et 8 : capsules 76 à 105 (sous le capot ; sécurité et confiance ; applications d'entreprise). `SERIES` = (76, 85), (86, 95) et (96, 105), brief commun dans `video/BRIEF_S678.md`. La 105 conclut tout le parcours.
 
 | Fichier | Contenu |
 |---|---|
