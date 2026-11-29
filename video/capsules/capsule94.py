@@ -160,7 +160,8 @@ SCENES = [
     dict(kind='open', draw=s1, text=(
         "Votre assistant promet à un client un remboursement qui n'existe pas. "
         "Le modèle s'est trompé. "
-        "Mais c'est en général votre entreprise qui en répond, pas le modèle.")),
+        "Mais c'est en général votre entreprise qui en répond, pas le modèle. "
+        "Pour le client, peu importe qui a rédigé la réponse : il s'adresse à vous.")),
     dict(kind='content', draw=s2, name="L'entreprise qui exploite l'IA répond", text=(
         "Quand l'assistant donne une mauvaise information, ou qu'un agent fait une mauvaise action, "
         "le client se tourne vers l'entreprise qui l'exploite. "
@@ -180,6 +181,7 @@ SCENES = [
     dict(kind='content', draw=s5, name='Ce que ça change côté produit', text=(
         "Côté produit, traitez une erreur de l'IA comme un incident de production : "
         "qui est alerté, qui corrige, qui prévient le client ? "
+        "Écrivez cette procédure avant le lancement, pas après. "
         "Et gardez en tête que les règles évoluent, et varient selon les pays. "
         "Ce sont des principes généraux : le juridique tranche.")),
     dict(kind='content', draw=s6, name='Questions à poser au cadrage', text=(

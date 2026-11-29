@@ -118,8 +118,6 @@ def s4(c, t, S):
     if prog(t, sp, 0.5) > 0.4:
         small(c, 'Spécification', 130, 600, 20, DARK)
         icon(c, t, sp + 0.1, 'doc', 307, 720, 100, RED)
-        for k, s in enumerate(['Objectif', 'Critères', 'Limites']):
-            chip(c, t, sp + 0.3 + k * 0.2, s, 130 + k * 0 , 800 + k * 0, PLL, DARK, 24) if k == 0 else None
         x = 130
         for k, s in enumerate(['Objectif', 'Critères']):
             x += chip(c, t, sp + 0.3 + k * 0.2, s, x, 830, WHITE, DARK, 24) + 10

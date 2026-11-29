@@ -22,28 +22,28 @@ def actor(c, t, at, kind, cx, cy, s, fill, fg, lab=None):
 def s1(c, t, S):
     opening(c, t, S, CAP, "Aucun modèle n'est *à l'abri*.")
     rg = S.cue('les règles du modèle')
-    card(c, t, rg, 90, 760, 900, 400, WHITE, 36, 'up')
+    card(c, t, rg, 90, 820, 900, 400, WHITE, 36, 'up')
     if prog(t, rg, 0.5) > 0.4:
-        small(c, 'Schéma', 140, 820, 20, DARK)
-        actor(c, t, rg + 0.1, 'user', 230, 960, DARK, LIGHT, DARK, 'Utilisateur')
-        card(c, t, rg + 0.2, 470, 860, 140, 200, DARK, 28, 'pop')
+        small(c, 'Schéma', 140, 880, 20, DARK)
+        actor(c, t, rg + 0.1, 'user', 230, 1020, DARK, LIGHT, DARK, 'Utilisateur')
+        card(c, t, rg + 0.2, 470, 920, 140, 200, DARK, 28, 'pop')
         if prog(t, rg + 0.2, 0.5) > 0.4:
-            icon(c, t, rg + 0.3, 'shield', 540, 940, 64, WHITE)
-            plain(c, 'Règles', 540, 1030, 24, WHITE, 'Medium', 'center')
-        actor(c, t, rg + 0.4, 'brain', 850, 960, DARK, LIGHT, DARK, 'Modèle')
+            icon(c, t, rg + 0.3, 'shield', 540, 1000, 64, WHITE)
+            plain(c, 'Règles', 540, 1090, 24, WHITE, 'Medium', 'center')
+        actor(c, t, rg + 0.4, 'brain', 850, 1020, DARK, LIGHT, DARK, 'Modèle')
         ct = S.cue('contourner')
         if t >= ct:
             # le chemin qui passe à côté des règles
-            arrow(c, t, ct, 300, 900, 380, 840, RED, 7, 0)
-            arrow(c, t, ct + 0.3, 380, 840, 700, 840, RED, 7, 0)
-            arrow(c, t, ct + 0.6, 700, 840, 780, 900, RED, 7, 20)
+            arrow(c, t, ct, 300, 960, 380, 900, RED, 7, 0)
+            arrow(c, t, ct + 0.3, 380, 900, 700, 900, RED, 7, 0)
+            arrow(c, t, ct + 0.6, 700, 900, 780, 960, RED, 7, 20)
     ci = S.cue('un contenu interdit')
     if t >= ci:
-        chip(c, t, ci, 'Contenu interdit', 90, 1200, RED, WHITE, 30)
+        chip(c, t, ci, 'Contenu interdit', 90, 1250, RED, WHITE, 30)
     dv = S.cue('déverrouillage')
     if t >= dv:
-        icon(c, t, dv, 'lock', 140, 1370, 56, WHITE)
-        reveal_plain(c, t, dv + 0.1, 'Jailbreak : « sortir de prison »', 200, 1385, 34, WHITE, 'Medium')
+        icon(c, t, dv, 'lock', 140, 1395, 56, WHITE)
+        reveal_plain(c, t, dv + 0.1, 'Jailbreak : littéralement « évasion »', 200, 1410, 34, WHITE, 'Medium')
 
 
 def s2(c, t, S):

@@ -58,8 +58,9 @@ def s2(c, t, S):
             for k, (s, fr) in enumerate([('1', 0.6), ('3', 0.45), ('7', 0.3)]):
                 y = 780 + k * 60
                 plain(c, s, 160, y + 32, 30, DARK)
-                bar(c, t, pb + k * 0.1, 210, y + 8, 500, 30, fr, RED if k == 0 else PL, WHITE, 0.6)
-            small(c, 'Chiffre suivant probable', 740, 840, 18, DARK)
+                bar(c, t, pb + k * 0.1, 210, y + 8, 380, 30, fr, RED if k == 0 else PL, WHITE, 0.6)
+            small(c, 'Chiffre suivant', 630, 815, 18, DARK)
+            small(c, 'le plus probable', 630, 845, 18, RED)
     j = S.cue('au jugé')
     card(c, t, j, 90, 1020, 900, 410, DARK, 36, 'up')
     if prog(t, j, 0.5) > 0.4:

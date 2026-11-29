@@ -1,10 +1,10 @@
 # Capsule 94 · Responsabilité et erreurs de l'IA
 
-Texte de la voix off (267 mots).
+Texte de la voix off (290 mots).
 
 ## Scène 1 · Accroche
 
-Votre assistant promet à un client un remboursement qui n'existe pas. Le modèle s'est trompé. Mais c'est en général votre entreprise qui en répond, pas le modèle.
+Votre assistant promet à un client un remboursement qui n'existe pas. Le modèle s'est trompé. Mais c'est en général votre entreprise qui en répond, pas le modèle. Pour le client, peu importe qui a rédigé la réponse : il s'adresse à vous.
 
 ## Scène 2 · L'entreprise qui exploite l'IA répond
 
@@ -20,7 +20,7 @@ Quatre réflexes réduisent le risque. Informer les utilisateurs qu'ils échange
 
 ## Scène 5 · Ce que ça change côté produit
 
-Côté produit, traitez une erreur de l'IA comme un incident de production : qui est alerté, qui corrige, qui prévient le client ? Et gardez en tête que les règles évoluent, et varient selon les pays. Ce sont des principes généraux : le juridique tranche.
+Côté produit, traitez une erreur de l'IA comme un incident de production : qui est alerté, qui corrige, qui prévient le client ? Écrivez cette procédure avant le lancement, pas après. Et gardez en tête que les règles évoluent, et varient selon les pays. Ce sont des principes généraux : le juridique tranche.
 
 ## Scène 6 · Questions à poser au cadrage
 

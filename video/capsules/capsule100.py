@@ -72,7 +72,7 @@ def s2(c, t, S):
         reveal_plain(c, t, sq + 0.4, 'FROM resiliations GROUP BY mois', 140, 1365, 32, RED, 'Medium')
     cm = S.cue('les commente')
     if t >= cm:
-        chip(c, t, cm, 'Commenté', 395, 900, WHITE, DARK, 20)
+        chip(c, t, cm, 'Commenté', 385, 900, WHITE, DARK, 20)
 
 
 def s3(c, t, S):

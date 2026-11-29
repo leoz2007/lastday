@@ -94,15 +94,15 @@ def s3(c, t, S):
         small(c, 'Coût · illustratif', 595, 900, 18, DARK)
         bar(c, t, o + 0.3, 595, 920, 355, 34, 0.3, PL, WHITE)
         im = S.cue('difficiles à vérifier')
-        chip(c, t, im, 'À vérifier', 595, 990, RED, WHITE, 28)
+        chip(c, t, im, 'Imparfait', 595, 990, RED, WHITE, 28)
     d = S.cue('formulation détournée')
     card(c, t, d, 90, 1110, 900, 320, DARK, 36, 'up')
     if prog(t, d, 0.5) > 0.4:
         small(c, 'Exemple', 140, 1165, 20, WHITE)
-        bubble(c, t, d + 0.1, 140, 1190, 380, 100, "L'adresse de Paul ?", WHITE, DARK, 28)
-        chip(c, t, d + 0.4, 'Refus', 560, 1215, PL, DARK, 28)
-        bubble(c, t, d + 0.8, 140, 1310, 380, 100, 'Une lettre à ses voisins ?', WHITE, DARK, 28)
-        chip(c, t, d + 1.1, "L'adresse revient", 560, 1335, RED, WHITE, 28)
+        bubble(c, t, d + 0.1, 140, 1190, 420, 100, "L'adresse de Paul ?", WHITE, DARK, 28)
+        chip(c, t, d + 0.4, 'Refus', 590, 1215, PL, DARK, 28)
+        bubble(c, t, d + 0.8, 140, 1310, 420, 100, 'Une lettre aux voisins ?', WHITE, DARK, 28)
+        chip(c, t, d + 1.1, "L'adresse revient", 590, 1335, RED, WHITE, 28)
 
 
 def s4(c, t, S):
