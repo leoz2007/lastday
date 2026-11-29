@@ -672,7 +672,35 @@ def draw_chrome(c, cap, idx, p_scene, kind):
             rrect(c, sx, y, max(h, sw * fr), h, h / 2, on)
     small(c, 'GEN AI EN 2 MIN', 60, 140, 24, fg)
     small(c, f'{cap.NUM:02d} · {cap.TITLE}', W - 60, 140, 24, fg, align='right')
-    small(c, 'DEVOTEAM AI APPS', W / 2, 1862, 24, fg, align='center')
+    draw_logo(c, kind)
+
+
+# ---------------------------------------------------------------- logo en pied de page
+LOGO_H = 88          # hauteur du logo (px)
+LOGO_CY = 1834       # centre vertical du logo
+LOGO_FILES = {'content': 'logo_couleur.png',      # fond blanc
+              'open': 'logo_fond_sombre.png',     # fond Dark Grey
+              'end': 'logo_blanc.png'}            # fond Red Poppy
+_LOGOS = {}
+
+
+def _logo(kind):
+    """Logo pré-redimensionné une fois (rééchantillonnage cubique) puis mis en cache."""
+    if kind not in _LOGOS:
+        im = skia.Image.open(os.path.join(ROOT, 'assets', LOGO_FILES[kind]))
+        w = round(im.width() * LOGO_H / im.height())
+        surf = skia.Surface(w, LOGO_H)
+        cc = surf.getCanvas()
+        cc.clear(skia.ColorTRANSPARENT)
+        cc.drawImageRect(im, skia.Rect.MakeWH(w, LOGO_H),
+                         skia.SamplingOptions(skia.CubicResampler.Mitchell()))
+        _LOGOS[kind] = surf.makeImageSnapshot()
+    return _LOGOS[kind]
+
+
+def draw_logo(c, kind):
+    im = _logo(kind)
+    c.drawImage(im, round(W / 2 - im.width() / 2), round(LOGO_CY - LOGO_H / 2))
 
 
 BG = {'open': DARK, 'content': WHITE, 'end': RED}
