@@ -201,7 +201,7 @@ SCENES = [
         "Côté produit, misez sur la prévention. "
         "Évitez les données personnelles dans l'entraînement ou le fine-tuning, l'ajustement d'un modèle sur vos données. "
         "Préférez le RAG, qui va chercher vos documents au moment de la question. "
-        "Là, supprimer un document de la base est simple, et facile à contrôler.")),
+        "Là, supprimer un document de la base est simple, et facile à contrôler, à condition de purger aussi les copies et les caches.")),
     dict(kind='content', draw=s6, name='Questions à poser au cadrage', text=(
         "Au cadrage, posez trois questions. "
         "Des données personnelles entrent-elles dans l'entraînement ou le fine-tuning ? "

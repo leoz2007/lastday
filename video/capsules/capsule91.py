@@ -135,7 +135,6 @@ def s4(c, t, S):
     card(c, t, b, 90, 540, 900, 440, LIGHT, 32, 'up')
     if prog(t, b, 0.5) > 0.4:
         small(c, 'Un curseur', 140, 600, 20, DARK)
-        cu = S.cue("C'est un curseur")
         se = S.cue('plus il est serré')
         u = clamp((t - se) / 1.5) if t >= se else 0
         pos = lerp(0.75, 0.2, ease(u))
@@ -148,8 +147,6 @@ def s4(c, t, S):
         bar(c, t, b + 0.3, 400, 826, 540, 32, 1 - pos * 0.8, RED, WHITE, 0.01)
         plain(c, 'Précision', 140, 925, 28, DARK)
         bar(c, t, b + 0.3, 400, 901, 540, 32, 0.2 + pos * 0.8, PL, WHITE, 0.01)
-        if t >= cu:
-            pass
     us = S.cue('des statistiques publiées')
     card(c, t, us, 90, 1010, 900, 200, LIGHT, 32, 'left')
     if prog(t, us, 0.5) > 0.4:

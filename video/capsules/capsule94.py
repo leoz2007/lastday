@@ -34,11 +34,11 @@ def s1(c, t, S):
 def s2(c, t, S):
     header(c, t, S, 'Le principe', "L'exploitant *répond*")
     nodes = [('gear', 'Fournisseur', 'fabricant', 90, LIGHT),
-             ('shield', 'Votre entreprise', "l'entreprise qui l'exploite", 380, RED),
-             ('user', 'Client', 'le client se tourne', 710, LIGHT)]
+             ('shield', 'Votre entreprise', "l'entreprise qui l'exploite", 390, RED),
+             ('user', 'Client', 'le client se tourne', 720, LIGHT)]
     for ic, s, kw, x, col in nodes:
         at = S.cue(kw)
-        w = 280 if x != 380 else 300
+        w = 300 if x == 390 else 270
         card(c, t, at, x, 560, w, 260, col, 32, 'pop')
         if prog(t, at, 0.5) > 0.4:
             fg = WHITE if col == RED else DARK

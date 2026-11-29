@@ -193,7 +193,7 @@ SCENES = [
     dict(kind='open', draw=s1, text=(
         "On peut obtenir un nouveau modèle sans l'entraîner, en mélangeant les poids "
         "de plusieurs modèles existants. "
-        "Cela s'appelle la fusion de modèles, en anglais model merging.")),
+        "Cela s'appelle la fusion de modèles, en anglais model merging. L'idée surprend, mais elle fonctionne parfois très bien.")),
     dict(kind='content', draw=s2, name='Le principe', text=(
         "Les poids, ce sont les très nombreux réglages internes d'un modèle. "
         "Partez d'un modèle de base, ajusté une fois pour le juridique, une autre fois pour le code. "

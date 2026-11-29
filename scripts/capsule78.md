@@ -1,10 +1,10 @@
 # Capsule 78 · Fusion de modèles
 
-Texte de la voix off (280 mots).
+Texte de la voix off (288 mots).
 
 ## Scène 1 · Accroche
 
-On peut obtenir un nouveau modèle sans l'entraîner, en mélangeant les poids de plusieurs modèles existants. Cela s'appelle la fusion de modèles, en anglais model merging.
+On peut obtenir un nouveau modèle sans l'entraîner, en mélangeant les poids de plusieurs modèles existants. Cela s'appelle la fusion de modèles, en anglais model merging. L'idée surprend, mais elle fonctionne parfois très bien.
 
 ## Scène 2 · Le principe
 

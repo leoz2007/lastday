@@ -54,7 +54,7 @@ def s2(c, t, S):
             c.drawCircle(175, y + 95, 55, _paint(WHITE))
             icon(c, t, at + 0.1, ic, 175, y + 95, 56, RED if k == 2 else DARK)
             reveal_plain(c, t, at + 0.15, s, 260, y + 85, 36, DARK, 'Medium')
-            reveal_plain(c, t, at + 0.25, sub, 260, y + 140, 28, DARK, 'Light')
+            reveal_plain(c, t, at + 0.25, sub, 260, y + 140, 28, DARK, 'Medium')
     an = S.cue('falsifier le manuel')
     card(c, t, an, 90, 1200, 900, 220, DARK, 32, 'up')
     if prog(t, an, 0.5) > 0.4:

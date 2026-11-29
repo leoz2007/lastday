@@ -71,28 +71,27 @@ def s2(c, t, S):
 
 def s3(c, t, S):
     header(c, t, S, 'Modèles de prix', 'Vendre un accès, un usage, *un résultat*')
-    cols = [('Par siège', 'abonnement par siège', 'user', 'Prix par utilisateur', 'Simple à vendre'),
-            ("À l'usage", "À l'usage", 'coin', 'Des crédits consommés', 'Payé selon la conso'),
-            ('Au résultat', 'Au résultat', 'check', 'Par dossier traité', 'Parle au métier')]
-    for k, (s, kw, ic, l1, l2) in enumerate(cols):
+    cols = [('Par siège', 'abonnement par siège', 'user', 'Prix par utilisateur'),
+            ("À l'usage", "À l'usage", 'coin', 'Des crédits consommés'),
+            ('Au résultat', 'Au résultat', 'check', 'Par dossier traité')]
+    for k, (s, kw, ic, l2) in enumerate(cols):
         at = S.cue(kw)
         x = 90 + k * 310
         hot = k == 2
-        card(c, t, at, x, 560, 280, 600, RED if hot else LIGHT, 32, 'up')
+        card(c, t, at, x, 560, 280, 480, RED if hot else LIGHT, 32, 'up')
         if prog(t, at, 0.5) > 0.4:
             fg = WHITE if hot else DARK
             c.drawCircle(x + 140, 700, 80, _paint(WHITE if not hot else DARK))
             icon(c, t, at + 0.1, ic, x + 140, 700, 80, RED if not hot else WHITE)
             plain(c, s, x + 140, 860, 34, fg, 'Medium', 'center')
-            small(c, l1, x + 140, 930, 16, fg, align='center')
-            text_block(c, t, at + 0.3, l2, x + 140, 1040, 28, 'Medium', fg, RED,
+            text_block(c, t, at + 0.3, l2, x + 140, 960, 30, 'Medium', fg, RED,
                        maxw=230, align='center', max_lines=2)
     df = S.cue('bien définir')
-    card(c, t, df, 90, 1200, 900, 220, DARK, 32, 'up')
+    card(c, t, df, 90, 1090, 900, 220, DARK, 32, 'up')
     if prog(t, df, 0.5) > 0.4:
-        icon(c, t, df + 0.1, 'target', 180, 1310, 70, RED)
-        reveal_plain(c, t, df + 0.2, "Mais qu'est-ce qu'un résultat ?", 260, 1295, 36, WHITE)
-        reveal_plain(c, t, df + 0.35, 'À définir avec le client', 260, 1350, 28, WHITE)
+        icon(c, t, df + 0.1, 'target', 180, 1200, 70, RED)
+        reveal_plain(c, t, df + 0.2, "Mais qu'est-ce qu'un résultat ?", 260, 1185, 36, WHITE)
+        reveal_plain(c, t, df + 0.35, 'À définir avec le client', 260, 1240, 28, WHITE)
 
 
 def s4(c, t, S):
@@ -112,7 +111,7 @@ def s4(c, t, S):
         mg = S.cue('la marge')
         if t >= mg:
             c.drawLine(140, 760, 940, 760, _paint(DARK, 4))
-            small(c, 'Prix du siège', 940, 745, 18, DARK, align='right')
+            small(c, 'Prix du siège', 140, 745, 18, DARK)
         rrect(c, 140, base, 800, 4, 2, DARK)
     fc = S.cue('imprévisible')
     card(c, t, fc, 90, 1000, 900, 430, LIGHT, 32, 'up')
@@ -172,32 +171,32 @@ SCENES = [
     dict(kind='open', draw=s1, text=(
         "Dans un logiciel classique, un client de plus ne coûte presque rien. "
         "Avec l'IA, chaque question posée a un coût. "
-        "Résultat : votre client le plus fidèle peut devenir le moins rentable.")),
+        "Votre client le plus fidèle peut devenir le moins rentable.")),
     dict(kind='content', draw=s2, name='Un coût variable à chaque usage', text=(
         "Pourquoi ? Chaque réponse consomme des tokens, ces morceaux de texte que le modèle lit et écrit, "
         "et parfois des appels d'outils. Comme un taxi au compteur : plus la course est longue, plus elle coûte. "
-        "Un long document, ou un agent qui enchaîne les étapes, coûte bien plus qu'une question courte.")),
+        "Un long document, ou un agent qui enchaîne les étapes, coûte plus qu'une question courte.")),
     dict(kind='content', draw=s3, name='Trois modèles de prix', text=(
-        "Trois modèles de prix existent. L'abonnement par siège : un prix par utilisateur, simple à vendre. "
+        "Trois modèles de prix. L'abonnement par siège : un prix par utilisateur, simple à vendre. "
         "À l'usage, avec des crédits : le client paie ce qu'il consomme. "
         "Au résultat : par dossier traité, par exemple. "
-        "Ce dernier parle au métier, mais exige de bien définir ce qu'est un résultat.")),
+        "Il parle au métier, mais exige de bien définir ce qu'est un résultat.")),
     dict(kind='content', draw=s4, name='Marge et facture imprévisible', text=(
         "Chaque modèle a ses risques. Au siège, quelques gros utilisateurs peuvent manger la marge. "
         "À l'usage, c'est le client qui subit : sa facture devient imprévisible, et il hésite à utiliser l'outil. "
         "Le prix répartit ce risque entre vous et lui.")),
     dict(kind='content', draw=s5, name='Ce que ça change côté produit', text=(
-        "Côté produit, plusieurs leviers. Des quotas, et des paliers d'offre. "
-        "Le choix du modèle par tâche : un petit modèle pour trier, un plus puissant seulement quand il le faut. "
+        "Côté produit, des leviers. Des quotas, et des paliers d'offre. "
+        "Le choix du modèle par tâche : un petit modèle pour trier, un plus puissant seulement si besoin. "
         "Et surtout, suivez le coût par client dès le premier jour, pour voir qui est rentable.")),
     dict(kind='content', draw=s6, name='Questions à poser au cadrage', text=(
-        "Au cadrage, posez trois questions. Que paie vraiment le client : un accès, une consommation, ou un résultat ? "
+        "Au cadrage, posez trois questions. Que paie vraiment le client : un accès, un usage, ou un résultat ? "
         "Que se passe-t-il si un client consomme dix fois plus que prévu ? "
         "Et suivez-vous le coût de chaque client ?")),
     dict(kind='end', draw=s7, text=(
-        "À retenir : en IA, chaque usage coûte, donc le prix doit suivre la valeur sans laisser filer la marge. "
+        "À retenir : en IA, chaque usage coûte, le prix doit suivre la valeur sans laisser filer la marge. "
         "Choisissez un modèle de prix, posez des limites, et mesurez le coût par client. "
-        "Prochaine capsule : la product discovery avec l'IA, pour prototyper et tester plus vite.")),
+        "Prochaine capsule : la product discovery avec l'IA, pour tester plus vite.")),
 ]
 
 import sys as _sys  # noqa: E402

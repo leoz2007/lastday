@@ -106,7 +106,7 @@ def s3(c, t, S):
             if prog(t, at, 0.5) > 0.4:
                 verdict(c, t, at + 0.1, 640, y + 50, True, 22)
                 plain(c, s, 680, y + 60, 28, DARK)
-        rs = S.cue('un résultat')
+        rs = S.cue('Pas un avis')
         if t >= rs:
             chip(c, t, rs, 'Un résultat', 772, 1250, RED, WHITE, 32, align='center')
 

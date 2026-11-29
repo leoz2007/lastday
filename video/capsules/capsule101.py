@@ -69,7 +69,7 @@ def s2(c, t, S):
             icon(c, t, rv + 0.3, 'check', 860, 700, 40, WHITE)
         for k, h in enumerate(['9 h', '10 h', '11 h', '12 h']):
             small(c, h, 300 + k * 200, 1050, 20, DARK)
-    m = S.cue('le matin')
+    m = S.cue('comme un collègue')
     card(c, t, m, 90, 1140, 900, 250, WHITE, 32, 'up')
     if prog(t, m, 0.5) > 0.4:
         outline(c, 90, 1140, 900, 250, 32, PLL, 4)
@@ -201,7 +201,7 @@ SCENES = [
         "C'est le principe de l'agent asynchrone.")),
     dict(kind='content', draw=s2, name='Le principe', text=(
         "Asynchrone veut dire : sans attendre la réponse en direct. "
-        "Vous confiez par exemple la correction d'un ensemble de bugs, ou la préparation d'un dossier. "
+        "Vous confiez la correction d'un ensemble de bugs, ou la préparation d'un dossier. "
         "L'agent travaille en arrière-plan, puis revient avec un résultat. "
         "Comme un collègue à qui l'on délègue un dossier le matin.")),
     dict(kind='content', draw=s3, name='Plusieurs agents en parallèle', text=(
@@ -211,7 +211,7 @@ SCENES = [
     dict(kind='content', draw=s4, name='Les enjeux', text=(
         "Cela demande de la rigueur. La spécification doit être claire dès le départ : "
         "en cours de route, l'agent ne peut pas toujours vous poser ses questions. "
-        "Il travaille dans un environnement isolé, une sorte de bac à sable, pour ne rien casser ailleurs. "
+        "Il travaille dans un environnement isolé, une sorte de bac à sable, pour ne rien casser. "
         "Et des points de contrôle permettent de suivre où il en est, et de reprendre la main.")),
     dict(kind='content', draw=s5, name='Ce que ça change côté produit', text=(
         "Côté produit, prévoyez le cadre. Des notifications quand la tâche avance, ou quand elle bloque. "
@@ -220,11 +220,11 @@ SCENES = [
     dict(kind='content', draw=s6, name='Questions à poser au cadrage', text=(
         "Au cadrage, posez trois questions. "
         "Quelles tâches sont assez bien définies pour être déléguées ? "
-        "Quel budget maximum accorder à chaque tâche ? "
+        "Quel budget maximum par tâche ? "
         "Et qui relit les résultats, et dans quel délai ?")),
     dict(kind='end', draw=s7, text=(
         "À retenir : un agent asynchrone travaille en arrière-plan, pendant que vous faites autre chose. "
-        "Votre rôle devient de bien spécifier, de répartir le travail et de relire. "
+        "Votre rôle : bien spécifier, répartir le travail et relire. "
         "Prochaine capsule : traduction et localisation, adapter un produit à chaque langue et à chaque culture.")),
 ]
 
